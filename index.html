@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+        }
+        header{
+            background-color: black;
+            display: flex;
+        }
+        ul{
+           padding-left: 200px;
+           padding-top: 30px;
+           display: flex;
+           list-style-type: none;
+        }
+        li{
+         font-family: Arial, Helvetica, sans-serif;
+         color: white;
+         font-size: 28px;
+         padding-left: 30px;
+        }
+        .cards{
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+         gap: 16px;
+         max-width: 1200px;
+         margin: auto;
+        }
+        h1{
+            color: black;
+            font-size: 10px;
+        }
+       
+        img:hover{
+            transform: scale(1.05);
+        }
+       
+      div img{
+        height: auto;
+        width: 100px;
+        display: block;
+      }
+      footer{
+        background-color: black;
+        color: white;
+      }
+
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="./assets/logo1.png" width="150px" height="100px">
+     <nav>
+        <ul>
+            <li>Menu</li>
+            <li>Lunch boxes</li>
+            <li>Platters</li>
+            <li>Specials</li>
+            <button style="border-radius: 10px; margin-left: 30px;">Search</button>
+            <label style="margin-left: 30px;"><input type="text"></label>
+        </ul>
+     </nav>
+    </header>
+    <main>
+    <section>
+      <img src="./assets/pic1.webp" width="100%">
+      <div>BEST FOOD FOR YOUR TASTE</div>
+    </section>
+     <article>
+        <div style="display: flex; flex-wrap: wrap;">
+            <div class="cards">
+             <img src="./assets/pic2.webp" >
+             <img src="./assets/pic3.webp">
+             <img src="./assets/pic4.webp">
+             <img src="./assets/pic5.webp">
+             <img src="./assets/pic6.webp">
+             <img src="./assets/pic7.webp">
+            </div>
+        </div>
+     </article>
+    <footer>
+        <p style="text-align: center; padding: 20px;"> © 2025 FoodieHub | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
